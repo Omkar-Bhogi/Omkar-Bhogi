@@ -11,6 +11,7 @@ M.Sc. Mechatronics & Robotics Student at Hochschule Schmalkalden, Germany
 - Production Digitalization
 - PLC Programming
 - Process Optimization
+- Robotics
 
 ## Technical Skills
 
@@ -25,6 +26,7 @@ M.Sc. Mechatronics & Robotics Student at Hochschule Schmalkalden, Germany
 - PLC Programming
 - Ladder Logic
 - HMI Configuration
+- ROS 2
 - Node-RED
 - MQTT
 
